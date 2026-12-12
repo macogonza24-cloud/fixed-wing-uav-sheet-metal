@@ -58,6 +58,15 @@ Every structural part was cut from flat sheet, bent and riveted by the team:
 
 ![Fuselage assembly](media/19-fuselage-assembly.jpg)
 
+## Fabrication drawings
+
+Every sheet-metal part was released as a shop drawing: flat pattern at scale, bend table (R = 1 × t, K = 0.40), hole table and formed-part views, with the nested DXF cut files generated from the same model.
+
+![Wing-box rib CC-05, flat pattern and bend table](media/20-drawing-wing-box-rib.jpg)
+
+- [Central wing box, 18 A3 sheets](drawings/central-wing-box-A3.pdf): assembly, 16 parts with flat patterns, bend and hole tables, and the 22-piece nesting layout.
+- [Main spar box, A0](drawings/main-spar-box-A0.pdf)
+
 More photos are in [`media/`](media/).
 
 ## Team
